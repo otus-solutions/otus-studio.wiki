@@ -7,9 +7,9 @@
 
 ## AdministrationUserResource
 
-PATH: /administration/users
+/administration/users
 
-     method  |  path     | description
+     **method  **|  **path     **| **description**
       GET    |  /fetch   | returns all users
       POST   |  /disable | disables all users in JSON
       POST   |  /enable  | enables all user in JSON
