@@ -7,7 +7,7 @@
 
 ## AdministrationUserResource
 
-`/administration/users`
+path: `/administration/users`
 
      method  |   path    | description
       GET    |  /fetch   | returns all users
@@ -15,21 +15,21 @@
       POST   |  /enable  | enables all user in JSON
 ## AuthenticationResource
 
-`authentication`
+path: `authentication`
 
      method  |  path     | description
-       POST   |  /login   | tries authenticate user and password in JSON
+      POST   |  /login   | tries authenticate user and password in JSON
   
 ## SystemConfigResource
 
-`/system`
+path: `/system`
 
     method  |  path     | description
      POST   |  /config  | creates user and email sender
   
 ## UserResource
 
-`/register`
+path: `/register`
 
      method  |  path                         | description
       POST   |  /user                        | creates user
