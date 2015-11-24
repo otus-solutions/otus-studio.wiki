@@ -20,9 +20,9 @@
      method  |  path     | description
        POST   |  /login   | tries authenticate user and password in JSON
   
-SystemConfigResource
+## SystemConfigResource
 
-PATH: /system
+`/system`
 
     method  |  path     | description
      POST   |  /config  | creates user and email sender
