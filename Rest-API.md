@@ -15,7 +15,7 @@ path: `/administration/users`
       POST   |  /enable  | enables all user in JSON
 ## AuthenticationResource
 
-path: `authentication`
+path: `/authentication`
 
      method  |  path     | description
       POST   |  /login   | tries authenticate user and password in JSON
