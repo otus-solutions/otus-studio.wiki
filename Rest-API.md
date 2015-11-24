@@ -17,20 +17,20 @@
 
 `authentication`
 
- method  |  path     | description
-  POST   |  /login   | tries authenticate user and password in JSON
+     method  |  path     | description
+       POST   |  /login   | tries authenticate user and password in JSON
   
 SystemConfigResource
 
 PATH: /system
 
- method  |  path     | description
-  POST   |  /config  | creates user and email sender
+    method  |  path     | description
+     POST   |  /config  | creates user and email sender
   
 ## UserResource
 
 `/register`
 
- method  |  path                         | description
-  POST   |  /user                        | creates user
-  GET    |  /user/email/exists/{email}   | verifies if user exists by email
+     method  |  path                         | description
+      POST   |  /user                        | creates user
+      GET    |  /user/email/exists/{email}   | verifies if user exists by email
