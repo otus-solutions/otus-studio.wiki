@@ -5,4 +5,11 @@
 
     Response Format > JSON
 
-* ## AdministrationUserResource
+## AdministrationUserResource
+
+PATH: /administration/users
+
+     method  |  path     | description
+      GET    |  /fetch   | returns all users
+      POST   |  /disable | disables all users in JSON
+      POST   |  /enable  | enables all user in JSON
