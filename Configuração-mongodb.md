@@ -51,6 +51,6 @@ Mais informações sobre autenticação no mongo [aqui](https://docs.mongodb.org
 
 ## Modelo utilizado hoje no banco
 
-O primeiro usuário tem acesso a todos os recursos disponíveis do mongodb, todas as novas bases de dados criadas por ele vem com um usuário já pré-definido chamando **_admin_** esse usuário se utiliza a role **dbOwner**, assim como está na imagem abaixo o usuário **_admin_** têm acesso somente para a base onde esta registrado.
+O primeiro usuário tem acesso a todos os recursos disponíveis do mongodb, todas as novas bases de dados criadas por ele vem com um usuário já pré-definido chamando **_admin_** esse usuário se utiliza da role **dbOwner**, assim como está na imagem abaixo o usuário **_admin_** têm acesso somente para a base onde esta registrado.
 
 ![](http://s27.postimg.org/qtmtbgbgz/recommendedconfig_2.png)
