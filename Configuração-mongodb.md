@@ -14,7 +14,7 @@ _//acessar o banco admin_
 
 #### Para criar um novo usuário:
 
-Estando no banco admin digite o comando abaixo, substituindo os critério para o novo usuário:
+Estando no banco admin digite o comando abaixo, substituindo os critérios para o novo usuário:
 
 `db.createUser({user:"login", pwd:"senha", roles:[ "role1", "role2" ] } )`
 
