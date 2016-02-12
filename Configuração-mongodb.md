@@ -26,6 +26,19 @@ Os privilégio são chamados de _roles_ na documentação do mongodb, alguns del
 
 _O primeiro usuário criado deve ter o poder de criar **usuários**, **bancos** e realizar configurações avançadas, por isso é importante utilizar roles com esse privilégio, recomenda-se utilizar a role **root**_
 
+Também é possível criar usuários por base, como o exemplo:
+
+`use meu_banco`
+`db.createUser(`
+    `{`
+      `user: "login",`
+      `pwd: "senha",`
+      `roles: [`
+         `{ role: "read", db: "meu_banco" }`
+      `]`
+    `}`
+`)`
+
 Mais informações sobre roles [aqui](https://docs.mongodb.org/manual/reference/built-in-roles/).
 
 Mais informações e exemplo de como criar usuários [aqui](https://docs.mongodb.org/manual/reference/method/db.createUser/)
