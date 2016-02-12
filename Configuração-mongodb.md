@@ -16,9 +16,9 @@ _//acessa o banco admin_
 
 Estando no banco admin digite o comando abaixo, substituindo os critério para o novo usuário:
 
-`db.createUser({user:"login", pwd:"senha", roles:[ "Privilégio1", "Privilégio2" ] } )`
+`db.createUser({user:"login", pwd:"senha", roles:[ "role1", "role2" ] } )`
 
-Os privilégio são chamados de _roles_ na documentação do mongodb, alguns deles são:
+Exemplo de roles:
 
 **dbOwner:** O proprietário do banco de dados pode executar qualquer ação administrativa no banco de dados.
 
