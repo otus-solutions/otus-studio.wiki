@@ -29,6 +29,7 @@ _O primeiro usuário criado deve ter o poder de criar **usuários**, **bancos** 
 Também é possível criar usuários por base, como o exemplo:
 
 `use meu_banco`
+
 `db.createUser({user: "login", pwd: "senha", roles: [{ role: "read", db: "meu_banco" }]})`
 
 Mais informações sobre roles [aqui](https://docs.mongodb.org/manual/reference/built-in-roles/).
