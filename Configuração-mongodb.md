@@ -8,7 +8,7 @@ Para criar usuários é preciso subir o serviço do mongo, dessa maneira:
 
 No mongo existe um banco já pré-definido na sua instalação que se chama admin, nele são realizadas as configurações iniciais para criar o primeiro usuário, para isso devemos realizar os seguintes comandos:
 
-_//acessa o banco admin_
+_//acessar o banco admin_
 
 `use admin`
 
