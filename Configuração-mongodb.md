@@ -41,6 +41,12 @@ O mongodb só realiza autenticações de usuários quando ele esta rodando com o
 
 `mongod --auth`
 
+Para adicionar autenticação juntamente ao serviço, utilize a seguinte configuração (mongod.conf):
+`
+security:
+  authorization: enabled
+`
+
 Nesse momento para executar qualquer comando é preciso se autenticar, seguindo esse exemplo:
 
 `use admin `
