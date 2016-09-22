@@ -1,3 +1,5 @@
+<div style="font-family: "Times New Roman">
+
 == Projeto Studio ==
 
 O projeto tem como intuito desenvolver uma plataforma para o desenvolvimento de formulários com baixa, media e alta complexidade. Fornecendo métodos e padrões, desenvolvidos com base em experiências, de 
@@ -13,42 +15,290 @@ O desenvolvimento da ferramente será realizado utilizando tecnologia de ponta. 
 
 Facilidade para aplicação em projetos já em andamento e modelagem visual facilidade são preocupações existentes no projeto. Evitando assim curvas absurdas de aprendizagem dos envolvidos e fazendo com que a preocupação seja totalmente voltada para os resultados e não para a ferramenta utilizada.
 
-== Database ==
 
-=== Download Dependencias === 
+= Fluxo de Construção =
+A construção de um formulário pode ser feita de varias maneiras. Nós indicamos um determinado fluxo com o intuito de facilitar
+o processo e evitar retrabalho.
 
-[http://wildfly.org/downloads/ Wildfly] : Versão 9.0.1.Final<br />
-[https://jdbc.postgresql.org/download.html JDBC Postgresql] : Versão 9.4 Build 1203<br />
-
-=== Adição Management User === 
-
-Para tornar possivel o acesso ao painel administrativo do servidor é necessario existir um usuario com as respectivas permissões.
-Adicione um usuario ''Management''.
-
-https://docs.jboss.org/author/display/WFLY8/add-user+utility<br />
-
-=== Deploy JDBC === 
-
-''Acessar URL''
-http://localhost:9990/console
-
-''Deployments'' ---> ''Add'' ---> ''Upload a new deployment'' ---> ''Choose File (jdbc)'' ---> ''Enable'' ---> ''Finish''<br />
-
-=== Configuração Datasource === 
-
-''Acessar URL''
-http://localhost:9990/console<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/fluxo_desenvolvimento_template_studio.png">
 
 
-''Configuration'' ---> ''Subsystems'' ---> ''Datasources'' ---> ''View'' --->  ''Add''<br />
+= Edição de Textos =
+Durante a adição de textos como labels e mensagens, é possivel aplicar alguns recursos como:
 
-'''PostgreSQL Datasource''' <br />
-''Name:'' studio <br />
-''JNDI:'' java:/jboss/datasources/studio<br /><br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/edition_text_toolbar.jpg">
 
-'''Detected Driver''' ---> ''postgresql-9.4-1203.jdbc4.jar''<br />
+* Negrito
+* Itálico
+* Sublinhado
+* Tachado
+* Centralizado
+* Justificado
+* Alinhado a Esquerda
+* Alinhado a Direita
+* Cor de Fundo
+* Cor de Texto
+* Remover Formatação
+* Escolher Cores
+
 <br />
 
-Dados especificos da base criada para uso da aplicação.<br />
+=Validações=
+O objetivo da validação é assegurar que as questões do formulário estejam adequadas e atendam às necessidades, ou seja, que cumpram as suas especificações.
 
-Test Connection - Success
+==Questão de Data==
+Uma questão de data apresenta resposta em formato de data (não contendo a hora), como em um calendário.
+
+<br />
+
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/question_data.png">
+
+<br />
+
+Suas validações:
+
+<br />
+
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/validacoes_data.png">
+
+<br />
+
+{| class="wikitable"
+|-
+! Nome do validador !! Definição
+|-
+| Questão Obrigatória || Indica se o preenchimento da resposta é obrigatório.
+|-
+| Intervalo de datas || Verifica se a resposta está dentro do intervalo de data permitido.
+|-
+| Data mínima esperada || Indica a data mínima esperada.
+|-
+| Data máxima esperada  || Indica a data máxima esperada.
+|-
+| Data futura  || Verifica se a data é posterior a data atual.
+|-
+| Data passada  || Verifica se a data é anterior a data atual.
+|}
+
+==Questão de Número Inteiro==
+Uma questão de número inteiro espera um número inteiro como resposta, não aceitando valores com vírgula.
+
+<br />
+
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_inteira.png">
+
+<br />
+
+<br />
+
+Suas validações:
+
+<br />
+
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_inteira_validadores.png">
+
+<br />
+
+{| class="wikitable"
+|-
+! Nome do validador !! Definição
+|-
+| Questão Obrigatória || Indica se o preenchimento da resposta é obrigatório.
+|-
+| Valor de Distinção || Indica se a resposta deve ser diferente do valor de distinção.
+|-
+| Valor mínimo esperado || Valor mínimo da resposta.
+|-
+| Valor máximo esperado || Valor máximo da resposta.
+|-
+| Quantidade total de dígitos do número || Indica a quantidade de dígitos do número.
+|-
+| Intervalo de valores || O valor a ser respondido deve estar dentro de um intervalo de valores.
+|}
+
+==Questão de Número Decimal==
+
+Uma questão de número decimal espera um número decimal (com vírgula) como resposta.
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_decimal.png">
+<br />
+
+Suas validações:
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_decimal_validadores.PNG">
+<br />
+
+{| class="wikitable"
+|-
+! Nome do validador !! Definição
+|-
+| Questão Obrigatória || Indica se o preenchimento da resposta é obrigatório.
+|-
+| Valor de Distinção || Indica se a resposta deve ser diferente do valor de distinção.
+|-
+| Valor mínimo esperado || Valor mínimo da resposta.
+|-
+| Valor máximo esperado || Valor máximo da resposta.
+|-
+| Quantidade de casas decimais || Indica a quantidade de casas decimais da resposta.
+|-
+| Intervalo de valores || Verifica se o valor está dentro de um intervalo de valores.
+|}
+
+==Questão de Seleção Única==
+Questões de Seleção única são questões onde existem diferentes alternativas de respostas pré-estabelecidas e apenas uma pode ser selecionada como resposta.
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_selecao_unica.png">
+<br />
+
+Suas validações:
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_selecao_unica_validadores.png">
+<br />
+
+{| class="wikitable"
+|-
+! Nome do validador !! Definição
+|-
+| Questão Obrigatória || Indica se o preenchimento da resposta é obrigatório.
+|-
+|}
+
+==Questão de Checkbox==
+Checkbox é um tipo de questão que permite múltiplas respostas. 
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_checkbox.png">
+<br />
+
+Suas validações:
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_checkbox_validadores.png">
+<br />
+
+{| class="wikitable"
+|-
+! Nome do validador !! Definição
+|-
+| Questão Obrigatória || Indica se o preenchimento da resposta é obrigatório.
+|-
+|}
+
+==Questão de Texto==
+Uma questão desse tipo espera como resposta um texto, podendo aceitar caracteres alfanuméricos.
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_texto.png">
+<br />
+
+Suas validações:
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_texto_validadores.png">
+<br />
+
+{| class="wikitable"
+|-
+! Nome do validador !! Definição
+|-
+| Questão Obrigatória || Indica se o preenchimento da resposta é obrigatório.
+|-
+| Caracteres Alfanuméricos || Indica que permite caracteres alfanuméricos, ou seja, o conjunto de caracteres alfabéticos e numéricos. 
+|-
+| Letra minúscula || O texto é transformado em minúsculo.
+|-
+| Letra maiúscula || O texto é transformado em maiúsculo.
+|-
+| Caracteres especiais || Indica que permite caracteres especiais no texto.
+|-
+| Quantidade de caracteres mínima || Informa o tamanho mínimo de caracteres que a resposta deverá ter.
+|-
+| Quantidade de caracteres máxima|| Indica o tamanho máximo de caracteres que a resposta deverá ter.
+|}
+
+==Questão de Email==
+Questão de e-mail espera como resposta um endereço de e-mail.
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_email.png">
+<br />
+
+Suas validações:
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_email_validadores.png">
+<br />
+
+{| class="wikitable"
+|-
+! Nome do validador !! Definição
+|-
+| Questão Obrigatória || Indica se o preenchimento da resposta é obrigatório.
+|-
+|}
+
+==Questão de Hora==
+Questões de hora esperam como resposta um horário em determinado instante de tempo dentro de um dia. 
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_time.png">
+<br />
+
+Suas validações:
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_time_validadores.png">
+<br />
+
+{| class="wikitable"
+|-
+! Nome do validador !! Definição
+|-
+| Questão Obrigatória || Indica se o preenchimento da resposta é obrigatório.
+|-
+| Hora mínima esperada || Indica a hora mínima esperada na resposta.
+|-
+| Hora máxima esperada || Indica a hora máxima esperada na resposta.
+|}
+
+==Questão de Telefone==
+Questão de telefone espera um número de telefone como resposta.
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_phone.png">
+<br />
+
+Suas validações:
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_phone_validadores.png">
+<br />
+
+{| class="wikitable"
+|-
+! Nome do validador !! Definição
+|-
+| Questão Obrigatória || Indica se o preenchimento da resposta é obrigatório.
+|-
+|}
+
+==Inserir Imagem==
+Inserir Imagem não representa uma questão e portanto não apresenta validações.
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/item_imagem.png">
+<br />
+
+
+==Inserir informação textual==
+Inserir Texto não representa uma questão e portanto não apresenta validações.
+
+<br />
+<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/item_message.png">
+<br />
+
