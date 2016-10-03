@@ -20,13 +20,12 @@ Facilidade para aplicação em projetos já em andamento e modelagem visual são
 A construção de um formulário pode ser feita de varias maneiras. Nós indicamos um determinado fluxo com o intuito de facilitar
 o processo e evitar retrabalho.
 
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/fluxo_desenvolvimento_template_studio.png">
-
+[[images/fluxo_desenvolvimento_template_studio.png|height="200"]]
 
 = Edição de Textos =
 Durante a adição de textos como labels e mensagens, é possivel aplicar alguns recursos como:
 
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/edition_text_toolbar.jpg">
+[[images/edition_text_toolbar.jpg|height="200"]]
 
 * Negrito
 * Itálico
@@ -51,7 +50,7 @@ Uma questão de data apresenta resposta em formato de data (não contendo a hora
 
 <br />
 
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/question_data.png">
+[[images/question_data.png|height="200"]]
 
 <br />
 
@@ -59,7 +58,7 @@ Suas validações:
 
 <br />
 
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/validacoes_data.png">
+[[images/validacoes_data.png|height="200"]]
 
 <br />
 
@@ -85,7 +84,7 @@ Uma questão de número inteiro espera um número inteiro como resposta, não ac
 
 <br />
 
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_inteira.png">
+[[images/questao_inteira.png|height="200"]]
 
 <br />
 
@@ -95,7 +94,7 @@ Suas validações:
 
 <br />
 
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_inteira_validadores.png">
+[[images/questao_inteira_validadores.PNG|height="200"]]
 
 <br />
 
@@ -121,13 +120,17 @@ Suas validações:
 Uma questão de número decimal espera um número decimal (com vírgula) como resposta.
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_decimal.png">
+
+[[images/questao_decimal.png|height="200"]]
+
 <br />
 
 Suas validações:
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_decimal_validadores.PNG">
+
+[[images/questao_decimal_validadores.png|height="200"]]
+
 <br />
 
 {| class="wikitable"
@@ -151,13 +154,17 @@ Suas validações:
 Questões de Seleção única são questões onde existem diferentes alternativas de respostas pré-estabelecidas e apenas uma pode ser selecionada como resposta.
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_selecao_unica.png">
+
+[[images/questao_selecao_unica.png|height="200"]]
+
 <br />
 
 Suas validações:
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_selecao_unica_validadores.png">
+
+[[images/questao_selecao_unica_validadores.png|height="200"]]
+
 <br />
 
 {| class="wikitable"
@@ -172,13 +179,17 @@ Suas validações:
 Checkbox é um tipo de questão que permite múltiplas respostas. 
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_checkbox.png">
+
+[[images/questao_checkbox.png|height="200"]]
+
 <br />
 
 Suas validações:
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_checkbox_validadores.png">
+
+[[images/questao_checkbox_validadores.png|height="200"]]
+
 <br />
 
 {| class="wikitable"
@@ -193,13 +204,17 @@ Suas validações:
 Uma questão desse tipo espera como resposta um texto, podendo aceitar caracteres alfanuméricos.
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_texto.png">
+
+[[images/questao_texto.png|height="200"]]
+
 <br />
 
 Suas validações:
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_texto_validadores.png">
+
+[[images/questao_texto_validadores.png|height="200"]]
+
 <br />
 
 {| class="wikitable"
@@ -225,13 +240,17 @@ Suas validações:
 Questão de e-mail espera como resposta um endereço de e-mail.
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_email.png">
+
+[[images/questao_email.png|height="200"]]
+
 <br />
 
 Suas validações:
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_email_validadores.png">
+
+[[images/questao_email_validadores.png|height="200"]]
+
 <br />
 
 {| class="wikitable"
@@ -246,13 +265,17 @@ Suas validações:
 Questões de hora esperam como resposta um horário em determinado instante de tempo dentro de um dia. 
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_time.png">
+
+[[images/questao_time.png|height="200"]]
+
 <br />
 
 Suas validações:
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_time_validadores.png">
+
+[[images/questao_time_validadores.png|height="200"]]
+
 <br />
 
 {| class="wikitable"
@@ -270,13 +293,17 @@ Suas validações:
 Questão de telefone espera um número de telefone como resposta.
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_phone.png">
+
+[[images/questao_phone.png|height="200"]]
+
 <br />
 
 Suas validações:
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/questao_phone_validadores.png">
+
+[[images/questao_phone_validadores.png|height="200"]]
+
 <br />
 
 {| class="wikitable"
@@ -291,7 +318,9 @@ Suas validações:
 Inserir Imagem não representa uma questão e portanto não apresenta validações.
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/item_imagem.png">
+
+[[images/item_imagem.png|height="200"]]
+
 <br />
 
 
@@ -299,6 +328,8 @@ Inserir Imagem não representa uma questão e portanto não apresenta validaçõ
 Inserir Texto não representa uma questão e portanto não apresenta validações.
 
 <br />
-<img height="200" src="https://googledrive.com/host/0B02ojmjf13KVRkhJWkNxcVA2eXM/item_message.png">
+
+[[images/item_message.png|height="200"]]
+
 <br />
 
