@@ -333,3 +333,29 @@ Inserir Texto não representa uma questão e portanto não apresenta validaçõe
 
 <br />
 
+=Navegação=
+Durante o preenchimento de um formulário o fluxo de questões apresentadas pode ser definido com base em regras. <br />
+
+'''Rota:''' Caminho entre duas questões, podendo possuir regras para acontecer ou não. <br />
+'''Rota Padrão:''' Caminho basico entre duas questão. Não pode possuir regras, obrigatoriamente. <br />
+
+A construção de rotas é feita de forma visual e pode ser acessada através da aba '''Navegação'''.
+
+[[images/navegacao_menu.png|height="200"]]
+
+A visualização da navegação será feita com base em questão já construidas, exemplo:
+
+[[images/navegacao.png|height="200"]]
+
+== Inspecionar ==
+Para facilitar a visualização dos relacionamentos de uma respectiva questão pode ser utilizada a opção '''Inspecionar''.
+
+[[images/inspecionar_menu.png|height="200"]]
+
+Após selecionar esse recurso será possivel clicar sobre o item desejado e serão destacados todos os relacionamentos do respectivo.
+
+[[images/inspecionar_navegacao.png|height="200"]]
+
+'''Verde :''' Rotas que chegam ao elemento selecionado.
+'''Vermelho :''' Rotas que saem ao elemento selecionado.
+'''Amarelho :''' Elemento selecionado.
