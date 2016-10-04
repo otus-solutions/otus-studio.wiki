@@ -374,7 +374,7 @@ Durante a resolução de regras para definir qual será a próxima questão ser�
 
 [[images/rota_padrao.png|height="200"]]
 
-== Condição de Rota ==
+=== Condição de Rota ===
 Uma condição de rota é um conjunto de regras que precisam ser verdadeiras para torná-la válida. Exemplo:
 
 [[images/regra_condicao.png|height="200"]]
