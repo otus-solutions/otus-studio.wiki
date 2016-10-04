@@ -356,6 +356,37 @@ Após selecionar esse recurso será possivel clicar sobre o item desejado e ser�
 
 [[images/inspecionar_navegacao.png|height="200"]]
 
-'''Verde :''' Rotas que chegam ao elemento selecionado.
-'''Vermelho :''' Rotas que saem ao elemento selecionado.
-'''Amarelho :''' Elemento selecionado.
+'''Verde :''' Rotas que chegam ao elemento selecionado. <br />
+'''Vermelho :''' Rotas que saem ao elemento selecionado. <br />
+'''Amarelho :''' Elemento selecionado. <br />
+
+== Rotas ==
+Para definir uma nova rota entre duas questões deve ser utilizado o recurso '''Rotas'''.
+Rotas sem fluem para o final do formulário, não sendo possivel definir rotas que retrocedam no fluxo de questões.
+
+[[images/rotas_menu.png|height="200"]]
+
+=== Rota Padrão ===
+Rotas padrões são representadas por uma linha reta e devem existir em todas as questões. Isso ira garantir que sempre seja possivel ''sair'' de uma questão.
+
+Durante a resolução de regras para definir qual será a próxima questão serão aplicadas todas as regras construidas e ao final será utilizada a rota padrão.
+'''Rotas padrões não possuirão regras.'''
+
+[[images/rota_padrao.png|height="200"]]
+
+== Condição de Rota ==
+Uma condição de rota é um conjunto de regras que precisam ser verdadeiras para torná-la válida. Exemplo:
+
+[[images/regra_condicao.png|height="200"]]
+
+É possivel utilizar multiplas condições. Caso qualquer uma das condições construidas seja válida a respectiva rota será aplicada.
+
+[[images/multiplas_regras_condicoes.png|height="200"]]
+
+== Questão Orfã ==
+Questões que não são acessiveis através de nenhuma rota são consideradas orfãs, e são identificadas pela cor  Marrom.
+
+[[images/questao_orfa.png|height="200"]]
+
+
+
