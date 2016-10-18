@@ -388,7 +388,7 @@ Questões que não são acessiveis através de nenhuma rota são consideradas or
 
 [[images/questao_orfa.png|height="200"]]
 
-== Comparadores para Regras ==
+== Comparadores ==
 {| class="wikitable"
 |-
 ! Comparador !! Definição
