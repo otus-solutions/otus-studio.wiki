@@ -388,5 +388,26 @@ Questões que não são acessiveis através de nenhuma rota são consideradas or
 
 [[images/questao_orfa.png|height="200"]]
 
+== Comparadores para Regras ==
+{| class="wikitable"
+|-
+! Comparador !! Definição
+|-
+| Diferente de || Resultado da comparação será positivo caso o valor de resposta seja qualquer valor diferente do informado na regra. 
+|-
+| Igual a || Resultado da comparação será positivo somente se o valor de resposta for igual a regra.
+|-
+| É maior que || Resultado da comparação será positivo somente se o valor de resposta for maior que o informado na regra. Valor igual é considerado invalido.
+|-
+| É maior ou igual a || Resultado da comparação será positivo se o valor de resposta for maior que o informado na regra. Valor igual é considerado válido.
+|-
+| É menor que || Resultado da comparação será positivo somente se o valor de resposta for menor que o informado na regra. Valor igual é considerado inválido.
+|-
+| É menor ou igual a || Resultado da comparação será positivo se o valor de resposta for menor que o informado na regra. Valor igual é considerado válido.
+|-
+| Contém || Resultado da comparação será positivo caso o valor informado na regra exista na resposta.
+|}
+
+
 
 
