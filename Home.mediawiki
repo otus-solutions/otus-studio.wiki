@@ -198,6 +198,11 @@ Suas validações:
 |-
 | Questão Obrigatória || Indica se o preenchimento da resposta é obrigatório.
 |-
+| Mínimo de Respostas || Possibilita indicar uma quantidade mínima de opções selecionadas.
+|-
+| Máximo de Respostas || Possibilita indicar uma quantidade máxima de opções selecionadas.
+|-
+| Quantidade Exata || Possibilita indicar uma quantidade exata de opções selecionadas.
 |}
 
 ==Questão de Texto==
