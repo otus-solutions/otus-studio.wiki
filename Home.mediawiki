@@ -411,6 +411,12 @@ Questões que não são acessiveis através de nenhuma rota são consideradas or
 | É menor ou igual a || Resultado da comparação será positivo se o valor de resposta for menor que o informado na regra. Valor igual é considerado válido.
 |-
 | Contém || Resultado da comparação será positivo caso o valor informado na regra exista na resposta.
+|-
+| Quantidade selecionada igual a  || Resultado da comparação somente será positivo caso o número de opção selecionadas seja igual ao valor informado na regra.
+|-
+| Quantidade mínima selecionada de  || Resultado da comparação será positivo caso o número de opção selecionadas seja igual ou superior ao valor informado na regra.
+|-
+| Quantidade máxima selecionada de  || Resultado da comparação será positivo caso o número de opção selecionadas seja igual ou inferior ao valor informado na regra.
 |}
 
 
